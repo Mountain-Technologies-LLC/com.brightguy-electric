@@ -40,6 +40,24 @@ namespace Infrastructure.Constructs
                     Validation = CertificateValidation.FromDns(hostedZone)
                 });
 
+            // The REST endpoint of S3 does not serve /folder/ as /folder/index.html, so rewrite it.
+            var indexRewrite = new Function(
+                this, "indexRewrite",
+                new FunctionProps
+                {
+                    Runtime = FunctionRuntime.JS_2_0,
+                    Code = FunctionCode.FromInline(@"function handler(event) {
+  var request = event.request;
+  var uri = request.uri;
+  if (uri.endsWith('/')) {
+    request.uri = uri + 'index.html';
+  } else if (uri.indexOf('.', uri.lastIndexOf('/')) === -1) {
+    request.uri = uri + '/index.html';
+  }
+  return request;
+}")
+                });
+
             var s3BucketOrigin = S3BucketOrigin.WithOriginAccessControl(props.Bucket);
 
 
@@ -55,7 +73,11 @@ namespace Infrastructure.Constructs
                         AllowedMethods = AllowedMethods.ALLOW_GET_HEAD,
                         CachedMethods = CachedMethods.CACHE_GET_HEAD,
                         ViewerProtocolPolicy = ViewerProtocolPolicy.REDIRECT_TO_HTTPS,
-                        CachePolicy = CachePolicy.CACHING_OPTIMIZED
+                        CachePolicy = CachePolicy.CACHING_OPTIMIZED,
+                        FunctionAssociations =
+                        [
+                            new FunctionAssociation { Function = indexRewrite, EventType = FunctionEventType.VIEWER_REQUEST }
+                        ]
                     },
                     ErrorResponses =
                     [
