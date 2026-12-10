@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { SectionOfferComponent } from './offer-section.component';
+import { OfferSectionComponent } from './offer-section.component';
 
-describe('SectionOfferComponent', () => {
-  let component: SectionOfferComponent;
-  let fixture: ComponentFixture<SectionOfferComponent>;
+describe('OfferSectionComponent', () => {
+  let component: OfferSectionComponent;
+  let fixture: ComponentFixture<OfferSectionComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [SectionOfferComponent]
+      imports: [OfferSectionComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(SectionOfferComponent);
+    fixture = TestBed.createComponent(OfferSectionComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
