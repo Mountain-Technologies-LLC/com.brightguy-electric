@@ -5,7 +5,7 @@ README.md, LICENSE, package.json   root scripts wrap angular/ and infrastructure
 angular/                           Angular 19 app
   src/site.ts                      imports the site JSON
   src/schema.ts                    TypeScript types for the JSON
-  src/app/components/              header, navbar, page, sections/* (one component per section type)
+  src/app/components/              header (navbar), page, sections/* (one component per section type)
   angular.json                     assets: public/ and data/brightguy-electric.com/ (minus json)
 data/
   brightguy-electric.com/

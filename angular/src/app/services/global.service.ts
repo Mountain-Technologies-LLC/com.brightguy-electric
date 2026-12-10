@@ -24,8 +24,6 @@ export class GlobalService {
     themeLight: null
   });
 
-  editing = new BehaviorSubject<boolean>(true);
-
   InitializeSchema(schema: Schema) {
     this.schema.next(schema);
   }

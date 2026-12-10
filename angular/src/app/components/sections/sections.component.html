@@ -37,11 +37,6 @@
 
 
   <div *ngIf="section.mainSocialAndContactSection != null" class="flex">
-    <div *ngIf="editing" class="flex-none self-center">
-      <app-main-social-and-contact-edit
-        [mainSocialAndContactSection]="section.mainSocialAndContactSection">
-      </app-main-social-and-contact-edit>
-    </div>
     <div class="flex-1">
       <app-main-social-and-contact-section
         [mainSocialAndContactSection]="section.mainSocialAndContactSection">

@@ -30,12 +30,6 @@ export class AppComponent implements OnInit {
         }
       }
     });
-
-    this.globalService.editing.subscribe({
-      next: newValue => {
-        this.editing = newValue;
-      }
-    });
   }
 
   schema: Schema = this.globalService.schema.value;
@@ -58,7 +52,6 @@ export class AppComponent implements OnInit {
 
   companyName: string = this.schema.companyName;
   logoFileName: string = this.schema.logoFileName ?? "/images/logo.png";
-  editing: boolean = this.globalService.editing.value;
 
   // Footer
   backgroundImage: string

@@ -16,6 +16,7 @@ npm run build               # from repo root, output in ./dist (prerenders every
 ```
 
 ## Gotchas
+- In-browser editing (edit menu, inline text editing, EditService) was removed. Content changes are made in the JSON only.
 - Section types available: button, contact, grid, image, mainCentered, mainImage, mainSocialAndContact, offer, text (see `schema.ts`).
 - The home page and each page need unique GUIDs (`pageId`, `sectionId`).
 - The data JSON is compiled into the main bundle, so the initial bundle is slightly over the 512 kB budget (warning only).

@@ -9,8 +9,6 @@ import { MainImageSectionComponent } from './main-sections/main-image-section/ma
 import { MainSocialAndContactSectionComponent } from "./main-sections/main-social-and-contact-section/main-social-and-contact-section.component";
 import { OfferSectionComponent } from "./offer-section/offer-section.component";
 import { TextSectionComponent } from "./text-section/text-section.component";
-import { MainSocialAndContactEditComponent } from "./main-sections/main-social-and-contact-section/main-social-and-contact-edit/main-social-and-contact-edit.component";
-import { GlobalService } from '../../services/global.service';
 import { ButtonSectionComponent } from './button-section/button-section.component';
 
 @Component({
@@ -25,7 +23,6 @@ import { ButtonSectionComponent } from './button-section/button-section.componen
       NgIf,
       MainCenteredSectionComponent,
       MainImageSectionComponent,
-      MainSocialAndContactEditComponent,
       MainSocialAndContactSectionComponent,
       OfferSectionComponent,
       TextSectionComponent,
@@ -33,16 +30,6 @@ import { ButtonSectionComponent } from './button-section/button-section.componen
 })
 export class SectionsComponent {
   sections = input<Section[]>();
-
-  constructor(private readonly globalService: GlobalService) {
-    this.globalService.editing.subscribe({
-      next: newValue => {
-        this.editing = newValue;
-      }
-    });
-  }
-
-  editing: boolean = this.globalService.editing.value;
 
   readonly defaultClasses = "container mx-auto px-1 sm:px-4 md:px-6 lg:px-8";
 }
