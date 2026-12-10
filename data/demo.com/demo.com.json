@@ -1,0 +1,33 @@
+{
+  "companyName": "Template Website",
+  "email": "email@company.com",
+  "footerImageFileName": "footer-bg.jpg",
+  "pageHome": {
+    "pageId": "a1675d52-b34a-4bb0-a6b8-388cebe1cd87",
+    "sections": [
+      {
+        "mainSocialAndContactSection": {
+          "sectionId": "b1607ce9-1b53-4418-bfbf-5b6a200706b7",
+          "socialLink": "https://www.facebook.com/mountaintechnologiesllc",
+          "socialName": "Facebook",
+          "socialUsername": "@facebook",
+          "subText": "Edit your website right within the page and publish. Yes! Edit the text right here! First introducing the main social and contact section. More to come. The simple website maker.",
+          "text": "Your one stop website maker!"
+        }
+      }
+    ]
+  },
+  "pages": [
+
+  ],
+  "phoneNumber": "(###) ###-####",
+  "phoneTel": "+10000000000",
+  "socialLink": "https://www.facebook.com/mountaintechnologiesllc",
+  "socialName": "Facebook",
+  "socialUsername": "@facebook",
+  "tagline": "Just make it.",
+  "themeDark": "dark",
+  "themeDefault": "light",
+  "themeLight": "light",
+  "usernameFacebook": "@company"
+}
