@@ -29,6 +29,7 @@ namespace Infrastructure
                     Account = string.IsNullOrEmpty(account) ? System.Environment.GetEnvironmentVariable("CDK_DEFAULT_ACCOUNT") : account,
                     Region = string.IsNullOrEmpty(region) ? System.Environment.GetEnvironmentVariable("CDK_DEFAULT_REGION") : region,
                 },
+                StackName = "InfrastructureStack-" + stackName,
                 Name = "InfrastructureStack-" + stackName,
             });
             app.Synth();

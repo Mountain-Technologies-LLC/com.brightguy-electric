@@ -25,8 +25,9 @@ namespace Infrastructure.Constructs
                 new BucketProps
                 {
                     BucketName = bucketName,
-                    RemovalPolicy = RemovalPolicy.DESTROY,
-                    AutoDeleteObjects = true,
+                    // Production site: keep the bucket and its images if the stack is deleted.
+                    RemovalPolicy = RemovalPolicy.RETAIN,
+                    Versioned = true,
 
                     // Settings for just access to s3 bucket
                     PublicReadAccess = true,

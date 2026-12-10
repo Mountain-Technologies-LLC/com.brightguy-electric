@@ -25,6 +25,11 @@ namespace Infrastructure.Constructs
                     DestinationBucket = props.Bucket,
                     Distribution = props.distribution,
                     DistributionPaths = ["/*"],
+                    // The site is about 1 GB: give the copy Lambda room to unpack it.
+                    MemoryLimit = 2048,
+                    EphemeralStorageSize = Size.Gibibytes(5),
+                    // Never delete files that are in the bucket but not in this build.
+                    Prune = false,
                 });
 
             // Output the website URL
