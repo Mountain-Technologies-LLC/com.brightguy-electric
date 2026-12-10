@@ -1,0 +1,965 @@
+{
+  "companyName": "Bright Guy Electric",
+  "email": "seantyson@brightguyelectric.com",
+  "logoFileName": "/images/bge/logo.png",
+  "pageHome": {
+    "pageId": "f9e64d6c-14cb-404f-9256-82f0dcfd41d0",
+    "sections": [
+      {
+        "mainSocialAndContactSection": {
+          "sectionId": "0-0-0-0-1",
+          "socialLink": "https://www.facebook.com/profile.php?id=61555169669613",
+          "socialName": "Facebook",
+          "subText": "Elevate your home with Bright Guy Electric, your trusted partner in electrical solutions. Our expert team brings quality in-home services, ensuring your safety and comfort. From installations to repairs, we power your space with reliability. Experience excellence in every connection with Bright Guy Electric.",
+          "text": "Reasonable pricing, not corporate pricing"
+        }
+      },
+      {
+        "imageSection": {
+          "sectionId": "0-0-0-0-2",
+          "imageFileName": "/images/bge/header.png"
+        }
+      },
+      {
+        "gridSection": {
+          "sectionId": "0-0-0-0-5",
+          "text": "Our Electrical Services",
+          "subText": "Please note that this list of electrical services is just a glimpse into the wide range of solutions we offer. We are equipped to handle any repairs and installations for residential wiring and electrical systems.",
+          "gridColsSection": [
+            {
+              "list": [
+                "Panel replacements",
+                "Energy-efficient and carbon-reduced upgrade solutions",
+                "Rewiring",
+                "Knob and tube repair",
+                "Car charger installation",
+                "Basement finishes",
+                "Light fixture install",
+                "Fuse box upgrades",
+                "Recessed lighting",
+                "Remodels",
+                "Shed wiring",
+                "Additional outlets",
+                "Replacing switches and receptacles",
+                "Smoke detector replacement"
+              ]
+            },
+            {
+              "list": [
+                "New home wiring",
+                "Thermostat replacement",
+                "Ethernet lines",
+                "Garage heater",
+                "Surge protection",
+                "Hot tub wiring",
+                "Ceiling fan",
+                "Exhaust fan",
+                "Electrical troubleshooting",
+                "Electrical upgrades",
+                "Flickering lights",
+                "Ground Fault protection",
+                "Security lighting",
+                "Safety inspection"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "gridSection": {
+          "sectionId": "0-0-0-0-5",
+          "gridColsSection": [
+            {
+              "subText": "Ask how we can give you a lifetime warranty on your homes electrical system!!!",
+              "text": "LIFETIME WARRANTY"
+            },
+            {
+              "subText": "Ask about the new technology designed to protect your sensitive electronics plugged into your home.",
+              "text": "ELECTRONICS PROTECTION"
+            },
+            {
+              "subText": "Ask about the new fire safety devices specifically designed to help prevent electrical fires. AFCI breakers will detect irregularities correlated to fire events and stop them before they start.",
+              "text": "LIFE SAVING DEVICES"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pageId": "d941ae52-ccdc-4909-8ec6-970411deb38c",
+      "link": "lighting",
+      "name": "Lighting ",
+      "sections": [
+        {
+          "mainImageSection": {
+            "sectionId": "e6b272ec-232c-4b17-80d6-bbbefbb7c74d",
+            "imageFileName": "bge/services/Lighting_Upgrades/26.jpeg"
+          }
+        },
+        {
+          "mainCenteredSection": {
+            "sectionId": "0dcc24f6-e7ea-4db4-934a-7fc6571edf9d",
+            "text": "LIGHTING IMPROVEMENTS",
+            "subText": "Elevate your surroundings and create an ambiance that resonates with sophistication."
+          }
+        },
+        {
+          "imageSection": {
+            "sectionId": "26c4c9da-f261-44f3-a930-1f0952971d4c",
+            "images": [
+              { "link": "images/bge/services/Lighting_Upgrades/1.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/1_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/2.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/2_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/3.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/3_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/4.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/4_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/5.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/5_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/7.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/7_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/8.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/8_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/9.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/9_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/10.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/10_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/11.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/11_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/12.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/12_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/13.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/13_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/14.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/14_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/15.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/15_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/16.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/16_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/17.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/17_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/18.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/18_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/19.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/19_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/21.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/21_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/22.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/22_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/23.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/23_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/24.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/24_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/25.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/25_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/27.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/27_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/28.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/28_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/29.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/29_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/30.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/30_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/31.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/31_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/32.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/32_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/33.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/33_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/34.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/34_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/35.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/35_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/36.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/36_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/37.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/37_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/38.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/38_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/39.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/39_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/40.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/40_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/41.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/41_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/42.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/42_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/43.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/43_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/44.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/44_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/45.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/45_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/46.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/46_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/47.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/47_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/48.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/48_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/49.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/49_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/50.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/50_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/51.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/51_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/52.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/52_sm.jpeg" },
+              { "link": "images/bge/services/Lighting_Upgrades/53.jpeg", "linkSm": "images/bge/services/Lighting_Upgrades/53_sm.jpeg" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "pageId": "251b0735-923c-4031-bb3d-9ab7766e37d3",
+      "link": "new-circuits",
+      "name": "New Circuits",
+      "pages": [
+        {
+          "pageId": "3a380683-9414-480e-b728-f0d3a5e81a5f",
+          "link": "ev-chargers",
+          "name": "EV Chargers",
+          "sections": [
+            {
+              "mainImageSection": {
+                "sectionId": "f0b579c1-dbab-411a-a264-df9d6d38598e",
+                "imageFileName": "bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/27.jpeg"
+              }
+            },
+            {
+              "mainCenteredSection": {
+                "sectionId": "4898d128-ae8c-49a3-94fc-9fcda7f103a0",
+                "text": "EV CHARGERS"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "67f110d4-4749-41ec-90c1-01c712de41d1",
+                "imageFileName": "/images/bge/services/New_Circuit_4A-EV_project_example_1/15.jpeg",
+                "imageFirst": true,
+                "text": "EV Charger Project 1"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "eaa42b61-6200-441e-a901-3f6ef7dba949",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/1.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/1_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/2_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/3.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/3_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/4.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/4_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/5.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/5_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/6.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/6_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/7.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/7_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/8.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/8_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/9.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/9_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/10.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/10_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/11.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/11_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/12.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/12_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/13.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/13_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/14.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/14_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_1/15.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_1/15_sm.jpeg" }
+                ]
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "67f110d4-4749-41ec-90c1-01c712de41d1",
+                "imageFileName": "/images/bge/services/New_Circuit_4A-EV_project_example_2/9.jpeg",
+                "imageFirst": true,
+                "text": "EV Charger Project 2"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "0a160cd2-557d-4cdb-abd2-9a62ed6500fc",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_2/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_2/2_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_2/3.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_2/3_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_2/4.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_2/4_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_2/5.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_2/5_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_2/6.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_2/6_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_2/7.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_2/7_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_2/8.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_2/8_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_2/10.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_2/10_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_2/11.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_2/11_sm.jpeg" }
+                ]
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "05d64799-e9bb-4a8b-97d1-d4d6eda547e1",
+                "imageFileName": "/images/bge/services/New_Circuit_4A-EV_project_example_3/5.jpeg",
+                "imageFirst": true,
+                "text": "EV Charger Project 3"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "0a160cd2-557d-4cdb-abd2-9a62ed6500fc",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_3/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_3/2_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_3/3.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_3/3_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_3/4.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_3/4_sm.jpeg" }
+                ]
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "67f110d4-4749-41ec-90c1-01c712de41d1",
+                "imageFileName": "/images/bge/services/New_Circuit_4A-EV_project_example_4/8.jpeg",
+                "imageFirst": true,
+                "text": "EV Charger Project 4"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "0a160cd2-557d-4cdb-abd2-9a62ed6500fc",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_4/1.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_4/1_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_4/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_4/2_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_4/3.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_4/3_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_4/4.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_4/4_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_4/5.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_4/5_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_4/6.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_4/6_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_4/7.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_4/7_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_4/9.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_4/9_sm.jpeg" }
+                ]
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "67f110d4-4749-41ec-90c1-01c712de41d1",
+                "imageFileName": "/images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/9.jpeg",
+                "imageFirst": true,
+                "text": "EV Charger With Off Peak Meter Program Project 1"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "0a160cd2-557d-4cdb-abd2-9a62ed6500fc",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/2_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/3.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/3_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/4.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/4_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/5.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/5_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/7.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/7_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/8.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/8_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/10.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/10_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/11.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/11_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/12.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/12_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/13.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/13_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/14.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/14_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/15.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/15_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/16.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/16_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/17.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/17_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/18.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/18_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/19.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/19_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/20.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/20_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/21.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/21_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/22.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/22_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/23.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/23_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/24.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/24_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/25.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/25_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/26.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/26_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/27.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/27_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/28.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/28_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/29.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program/29_sm.jpeg" }
+                ]
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "67f110d4-4749-41ec-90c1-01c712de41d1",
+                "imageFileName": "/images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program_2/1.jpeg",
+                "imageFirst": true,
+                "text": "EV Charger With Off Peak Meter Program Project 2"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "0a160cd2-557d-4cdb-abd2-9a62ed6500fc",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program_2/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program_2/2_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program_2/3.jpeg", "linkSm": "images/bge/services/New_Circuit_4A-EV_project_example_Xcel_Energy_off_peak_meter_program_2/3_sm.jpeg" }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "2da93923-314a-4820-8ce6-b0ed196e59a4",
+          "link": "hot-tub-circuits",
+          "name": "Hot Tub and Pool",
+          "sections": [
+            {
+              "mainImageSection": {
+                "sectionId": "99264327-82a0-450c-821f-c43dbac744ff",
+                "imageFileName": "bge/services/New_Circuit_4B-Hot_Tub_project_example_2/1.jpeg"
+              }
+            },
+            {
+              "mainCenteredSection": {
+                "sectionId": "58e48cf3-3c0a-4498-841f-149482f56b82",
+                "text": "HOT TUB AND POOL"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "c6725d14-1e70-48b8-9241-6dd734d7ca6b",
+                "imageFileName": "/images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/11.jpeg",
+                "imageFirst": true,
+                "text": "Hot Tub Project 1"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "fbaa44bb-d181-4920-9c3f-dc28a6dea289",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/1.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/1_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/2_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/3.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/3_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/4.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/4_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/5.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/5_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/6.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/6_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/7.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/7_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/8.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/8_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/9.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/9_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/10.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/10_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/11.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/11_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/12.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/12_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/13.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/13_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/14.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/14_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/15.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_1/15_sm.jpeg" }
+                ]
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "96f2d2f9-1c10-4016-8d79-0016aa569ba8",
+                "imageFileName": "/images/bge/services/New_Circuit_4B-Hot_Tub_project_example_2/1.jpeg",
+                "imageFirst": true,
+                "text": "Hot Tub Project 2"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "0a160cd2-557d-4cdb-abd2-9a62ed6500fc",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_2/1.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_2/1_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_2/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_2/2_sm.jpeg" }
+                ]
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "9c7aa7a0-b1c7-4797-9313-781b3d30eae3",
+                "imageFileName": "/images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/5.jpeg",
+                "imageFirst": true,
+                "text": "Hot Tub Project 3"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "0645f89e-812f-4668-95be-4b6cddcc13c0",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/1.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/1_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/2_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/3.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/3_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/4.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/4_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/5.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/5_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/6.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/6_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/7.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/7_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/8.jpeg", "linkSm": "images/bge/services/New_Circuit_4B-Hot_Tub_project_example_3/8_sm.jpeg" }
+                ]
+              }
+            },
+            {
+              "mainImageSection": {
+                "sectionId": "cc2bb5a8-1071-45db-90ee-619f1b5a9461",
+                "imageFileName": "bge/services/New_Circuit_4C-Pool_Heater_project_example_1/4.jpeg"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "786283bd-fee2-4800-bbeb-c34d1ddfaeee",
+                "imageFileName": "/images/bge/services/New_Circuit_4C-Pool_Heater_project_example_1/1.jpeg",
+                "imageFirst": true,
+                "text": "Pool Heater Project 1"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "8f813ece-a1e5-47d0-b202-3116c32c4516",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4C-Pool_Heater_project_example_1/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4C-Pool_Heater_project_example_1/2_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4C-Pool_Heater_project_example_1/3.jpeg", "linkSm": "images/bge/services/New_Circuit_4C-Pool_Heater_project_example_1/3_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4C-Pool_Heater_project_example_1/4.jpeg", "linkSm": "images/bge/services/New_Circuit_4C-Pool_Heater_project_example_1/4_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4C-Pool_Heater_project_example_1/5.jpeg", "linkSm": "images/bge/services/New_Circuit_4C-Pool_Heater_project_example_1/5_sm.jpeg" }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "c695b835-6455-42ed-ba1a-ce9e8a3b3e29",
+          "link": "new-construction-and-remodeling",
+          "name": "New Construction and Remodeling",
+          "sections": [
+            {
+              "mainImageSection": {
+                "sectionId": "21db6e73-099a-4028-9ed4-81ef962dfead",
+                "imageFileName": "bge/services/New_Circuit_4D-New_Construction_Remodel/1.jpeg"
+              }
+            },
+            {
+              "mainCenteredSection": {
+                "sectionId": "9fd0dacd-cf24-4f3a-8894-190733c6f395",
+                "subText": "Precision in every detail, care in every corner. Our remodels redefine excellence with meticulous attention and a commitment to leaving your home flawless. Elevate your space without the worry - Where transformation meets perfection.",
+                "text": "NEW CONSTRUCTION AND REMODELING"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "3533d6de-9f83-440b-9286-221e116e698c",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/1.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/1_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/2_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/3.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/3_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/4.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/4_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/5.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/5_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/6.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/6_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/7.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/7_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/8.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/8_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/9.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/9_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/10.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/10_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/11.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/11_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/12.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/12_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/13.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/13_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/14.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/14_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/15.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/15_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/16.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/16_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/17.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/17_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/18.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/18_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/19.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/19_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/20.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/20_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/21.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/21_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/22.jpeg", "linkSm": "images/bge/services/New_Circuit_4D-New_Construction_Remodel/22_sm.jpeg" }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "f614e67a-7dcf-4f01-b796-2e88f5403e1a",
+          "link": "underground-and-trenching",
+          "name": "Underground and Trenching",
+          "sections": [
+            {
+              "mainImageSection": {
+                "sectionId": "03d53a1b-d023-49bc-b97d-221085d3c46c",
+                "imageFileName": "bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/12.jpeg"
+              }
+            },
+            {
+              "mainCenteredSection": {
+                "sectionId": "f6830f23-561e-4b48-a40b-f17e3c1bbe75",
+                "text": "UNDERGROUND AND TRENCHING"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "baa7b239-b5a8-4f1f-aefd-27510040b20c",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/1.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/1_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/2_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/3.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/3_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/4.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/4_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/5.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/5_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/6.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/6_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/7.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/7_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/8.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/8_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/9.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/9_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/10.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/10_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/11.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/11_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/12.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/12_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/13.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/13_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/14.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/14_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/15.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/15_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/16.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/16_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/17.jpeg", "linkSm": "images/bge/services/New_Circuit_4E-Underground_trenching_Project_Example_1/17_sm.jpeg" }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "d477660d-1748-4eed-9d59-e80a41a36e7b",
+          "link": "floor-heat",
+          "name": "Floor Heat",
+          "sections": [
+            {
+              "mainImageSection": {
+                "sectionId": "09a388b3-e8c1-47d5-98b0-744a2589d1cf",
+                "imageFileName": "bge/services/New_Circuit_4F_-In_Floor_Heat/6.jpeg"
+              }
+            },
+            {
+              "mainCenteredSection": {
+                "sectionId": "ab1162fc-9031-40a9-a27c-934bedb9f34a",
+                "text": "FLOOR HEAT"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "25a17f1c-c6a8-4d0e-9029-b581be0d8d9b",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4F_-In_Floor_Heat/1.jpeg", "linkSm": "images/bge/services/New_Circuit_4F_-In_Floor_Heat/1_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4F_-In_Floor_Heat/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4F_-In_Floor_Heat/2_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4F_-In_Floor_Heat/3.jpeg", "linkSm": "images/bge/services/New_Circuit_4F_-In_Floor_Heat/3_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4F_-In_Floor_Heat/4.jpeg", "linkSm": "images/bge/services/New_Circuit_4F_-In_Floor_Heat/4_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4F_-In_Floor_Heat/5.jpeg", "linkSm": "images/bge/services/New_Circuit_4F_-In_Floor_Heat/5_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4F_-In_Floor_Heat/6.jpeg", "linkSm": "images/bge/services/New_Circuit_4F_-In_Floor_Heat/6_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4F_-In_Floor_Heat/7.jpeg", "linkSm": "images/bge/services/New_Circuit_4F_-In_Floor_Heat/7_sm.jpeg" }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "2174a568-6baf-425e-bd98-7e8c9a09492b",
+          "link": "auxiliary-building-power",
+          "name": "Auxiliary Building Power",
+          "sections": [
+            {
+              "mainImageSection": {
+                "sectionId": "cfd8239a-853d-4488-bf1e-98a1355a4849",
+                "imageFileName": "bge/services/New_Circuit_4G-Project_example_1/4.jpeg"
+              }
+            },
+            {
+              "mainCenteredSection": {
+                "sectionId": "1d588a7a-aed0-4b19-af9a-f2ae1706ad8f",
+                "text": "AUXILIARY BUILDING POWER"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "f836c0b7-687b-4c4d-93dd-86f8b225cc53",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4G-Project_example_1/1.jpeg", "linkSm": "images/bge/services/New_Circuit_4G-Project_example_1/1_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4G-Project_example_1/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4G-Project_example_1/2_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4G-Project_example_1/3.jpeg", "linkSm": "images/bge/services/New_Circuit_4G-Project_example_1/3_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4G-Project_example_1/4.jpeg", "linkSm": "images/bge/services/New_Circuit_4G-Project_example_1/4_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4G-Project_example_1/5.jpeg", "linkSm": "images/bge/services/New_Circuit_4G-Project_example_1/5_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4G-Project_example_1/6.jpeg", "linkSm": "images/bge/services/New_Circuit_4G-Project_example_1/6_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4G-Project_example_1/7.jpeg", "linkSm": "images/bge/services/New_Circuit_4G-Project_example_1/7_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4G-Project_example_1/8.jpeg", "linkSm": "images/bge/services/New_Circuit_4G-Project_example_1/8_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4G-Project_example_1/9.jpeg", "linkSm": "images/bge/services/New_Circuit_4G-Project_example_1/9_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4G-Project_example_1/10.jpeg", "linkSm": "images/bge/services/New_Circuit_4G-Project_example_1/10_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4G-Project_example_1/11.jpeg", "linkSm": "images/bge/services/New_Circuit_4G-Project_example_1/11_sm.jpeg" }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "86546264-45cc-4dad-80a3-5bb1a5767002",
+          "link": "backup-generator-systems",
+          "name": "Backup Generator Systems",
+          "sections": [
+            {
+              "mainImageSection": {
+                "sectionId": "c9f23ab9-e397-4605-86b6-5348dae865c8",
+                "imageFileName": "bge/services/New_Circuit_4H-Generator_Back_up_Systems/3.jpeg"
+              }
+            },
+            {
+              "mainCenteredSection": {
+                "sectionId": "97b7c612-c2fd-45c8-8f35-34e0d3a7a2ce",
+                "text": "BACKUP GENERATOR SYSTEMS"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "4e7091b7-4480-4890-8a83-b58b6ab9954b",
+                "images": [
+                  { "link": "images/bge/services/New_Circuit_4H-Generator_Back_up_Systems/1.jpeg", "linkSm": "images/bge/services/New_Circuit_4H-Generator_Back_up_Systems/1_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4H-Generator_Back_up_Systems/2.jpeg", "linkSm": "images/bge/services/New_Circuit_4H-Generator_Back_up_Systems/2_sm.jpeg" },
+                  { "link": "images/bge/services/New_Circuit_4H-Generator_Back_up_Systems/3.jpeg", "linkSm": "images/bge/services/New_Circuit_4H-Generator_Back_up_Systems/3_sm.jpeg" }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "0138392f-7ffb-43ae-b10e-81a997ecca5e",
+          "link": "bath-fans-w-humidistat",
+          "name": "Bath Fans with Humidistat",
+          "sections": [
+            {
+              "mainImageSection": {
+                "sectionId": "a1fa04d4-1a3b-4b77-9e9a-972756fad436",
+                "imageFileName": "bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/22.jpeg"
+              }
+            },
+            {
+              "mainCenteredSection": {
+                "sectionId": "9a5da7ab-a0cc-4295-8a52-482c4d829556",
+                "text": "BATH FANS WITH HUMIDISTAT"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "7050e137-45c6-4640-8bb0-20da1e8846f2",
+                "images": [
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/2.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/2_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/4.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/4_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/6.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/6_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/8.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/8_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/10.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/10_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/12.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/12_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/14.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/14_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/16.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/16_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/18.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/18_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/22.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/22_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/24.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/24_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/28.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/28_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/30.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/30_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/32.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/32_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/34.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/34_sm.jpeg" },
+                  { "link": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/36.jpeg", "linkSm": "images/bge/services/Bath_Fan_Intallation_with_Bath_fan_Options/36_sm.jpeg" }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "2f899464-dbdd-4920-b388-eee4ed2de0b5",
+          "link": "speakers",
+          "name": "Speakers",
+          "sections": [
+            {
+              "mainImageSection": {
+                "sectionId": "7c97be3b-3265-4408-8b34-6dad98b58813",
+                "imageFileName": "bge/services/Speaker_installation/2.jpeg"
+              }
+            },
+            {
+              "mainCenteredSection": {
+                "sectionId": "924789b2-adf1-47b6-aa6c-ebfc0cd05e03",
+                "text": "SPEAKERS"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "55e9f25f-53cd-4e07-a84c-f0043b3440d9",
+                "images": [
+                  { "link": "images/bge/services/Speaker_installation/1.jpeg", "linkSm": "images/bge/services/Speaker_installation/1_sm.jpeg" },
+                  { "link": "images/bge/services/Speaker_installation/2.jpeg", "linkSm": "images/bge/services/Speaker_installation/2_sm.jpeg" },
+                  { "link": "images/bge/services/Speaker_installation/3.jpeg", "linkSm": "images/bge/services/Speaker_installation/3_sm.jpeg" },
+                  { "link": "images/bge/services/Speaker_installation/4.jpeg", "linkSm": "images/bge/services/Speaker_installation/4_sm.jpeg" }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "b19d78a0-c405-46ed-b3a6-e8bb8340907e",
+          "link": "leviton-product-line",
+          "name": "Leviton Product Line",
+          "sections": [
+            {
+              "mainImageSection": {
+                "sectionId": "7c97be3b-3265-4408-8b34-6dad98b58813",
+                "imageFileName": "bge/services/Leviton_Product_pages/6.jpeg"
+              }
+            },
+            {
+              "mainCenteredSection": {
+                "sectionId": "9702b0f7-cd64-413d-9244-2e04fb537916",
+                "text": "LEVITON PRODUCT LINE"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "6294adda-2428-4d90-934e-4b6099d4b89d",
+                "imageFileName": "/images/bge/services/Leviton_Product_pages/6.jpeg",
+                "imageFirst": true,
+                "text": "Residential Home Products",
+                "subText": "Leviton residential products are the brand most preferred by builders and electrical contractors. Our state-of-the-art wiring devices and energy-saving lighting controls contribute to a safer, more efficient living space while improving energy conservation."
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "9890edb5-f5e7-411d-9dc2-982211c708d1",
+                "images": [
+                  { "link": "images/bge/services/Leviton_Product_pages/7.jpeg", "linkSm": "images/bge/services/Leviton_Product_pages/7_sm.jpeg" },
+                  { "link": "images/bge/services/Leviton_Product_pages/8.jpeg", "linkSm": "images/bge/services/Leviton_Product_pages/8_sm.jpeg" },
+                  { "link": "images/bge/services/Leviton_Product_pages/5.jpeg", "linkSm": "images/bge/services/Leviton_Product_pages/5_sm.jpeg" },
+                  { "link": "images/bge/services/Leviton_Product_pages/1.jpeg", "linkSm": "images/bge/services/Leviton_Product_pages/1_sm.jpeg" },
+                  { "link": "images/bge/services/Leviton_Product_pages/2.jpeg", "linkSm": "images/bge/services/Leviton_Product_pages/2_sm.jpeg" },
+                  { "link": "images/bge/services/Leviton_Product_pages/3.jpeg", "linkSm": "images/bge/services/Leviton_Product_pages/3_sm.jpeg" },
+                  { "link": "images/bge/services/Leviton_Product_pages/4.jpeg", "linkSm": "images/bge/services/Leviton_Product_pages/4_sm.jpeg" }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pageId": "8aa7af88-7347-455c-9510-1e0aa43504e5",
+      "link": "more",
+      "name": "More",
+      "pages": [
+        {
+          "pageId": "340d3257-45b6-4c60-aa21-0ba1bc168824",
+          "link": "safety-upgrades",
+          "name": "Safety Upgrades",
+          "sections": [
+            {
+              "mainImageSection": {
+                "sectionId": "6e050fed-9f7c-469b-9af1-e3d1c9a4b414",
+                "imageFileName": "bge/services/Safety_Upgrades/10.jpeg"
+              }
+            },
+            {
+              "mainCenteredSection": {
+                "sectionId": "8f8a4494-1d47-4734-b460-d1663200122a",
+                "text": "SAFETY UPGRADES"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "0-0-0-0-2",
+                "imageFileName": "/images/bge/services/Safety_Upgrades/9.jpeg",
+                "imageFirst": true,
+                "text": "Whole Home Surge Protection"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "0-0-0-0-2",
+                "imageFileName": "/images/bge/services/Safety_Upgrades/6.jpeg",
+                "imageFirst": true,
+                "text": "Computerized Fire Prevention"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "0-0-0-0-2",
+                "imageFileName": "/images/bge/services/Safety_Upgrades/8.jpeg",
+                "imageFirst": true,
+                "text": "Ground Fault Shock Prevention"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "8900c260-4c60-45f4-8f3b-7b1e622518bf",
+                "images": [
+                  { "link": "images/bge/services/Safety_Upgrades/7.jpeg", "linkSm": "images/bge/services/Safety_Upgrades/7_sm.jpeg" },
+                  { "link": "images/bge/services/Safety_Upgrades/1.jpeg", "linkSm": "images/bge/services/Safety_Upgrades/1_sm.jpeg" },
+                  { "link": "images/bge/services/Safety_Upgrades/2.jpeg", "linkSm": "images/bge/services/Safety_Upgrades/2_sm.jpeg" },
+                  { "link": "images/bge/services/Safety_Upgrades/3.jpeg", "linkSm": "images/bge/services/Safety_Upgrades/3_sm.jpeg" },
+                  { "link": "images/bge/services/Safety_Upgrades/4.jpeg", "linkSm": "images/bge/services/Safety_Upgrades/4_sm.jpeg" },
+                  { "link": "images/bge/services/Safety_Upgrades/5.jpeg", "linkSm": "images/bge/services/Safety_Upgrades/5_sm.jpeg" },
+                  { "link": "images/bge/services/Safety_Upgrades/10.jpeg", "linkSm": "images/bge/services/Safety_Upgrades/10_sm.jpeg" }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "49590671-e182-4179-b383-b86686574931",
+          "link": "service-upgrades-and-panel-changes",
+          "name": "Service Upgrades and Panel Changes",
+          "sections": [
+            {
+              "mainImageSection": {
+                "sectionId": "4d813304-b2c6-41c4-bbc7-29619d7201d4",
+                "imageFileName": "bge/services/Meter_and_Loadcenter_upgrades/1.jpeg"
+              }
+            },
+            {
+              "mainCenteredSection": {
+                "sectionId": "43d1511b-3f3e-4413-bb03-eba0de6c6241",
+                "text": "SERVICE UPGRADES AND PANEL CHANGES"
+              }
+            },
+            {
+              "imageSection": {
+                "sectionId": "12d41d2f-cca6-431a-8a39-6d8f1b8a9dfe",
+                "images": [
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/1.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/1_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/2.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/2_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/3.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/3_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/4.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/4_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/5.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/5_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/6.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/6_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/7.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/7_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/8.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/8_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/9.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/9_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/10.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/10_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/11.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/11_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/12.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/12_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/13.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/13_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/14.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/14_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/15.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/15_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/16.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/16_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/17.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/17_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/18.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/18_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/19.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/19_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/20.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/20_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/21.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/21_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/22.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/22_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/23.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/23_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/24.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/24_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/25.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/25_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/26.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/26_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/27.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/27_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/29.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/29_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/30.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/30_sm.jpeg" },
+                  { "link": "images/bge/services/Meter_and_Loadcenter_upgrades/31.jpeg", "linkSm": "images/bge/services/Meter_and_Loadcenter_upgrades/31_sm.jpeg" }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pageId": "6595e77a-8700-47a5-b86c-f50c13e0a739",
+      "name": "Company",
+      "link": "company",
+      "sections": [
+        {
+          "mainImageSection": {
+            "sectionId": "0-0-0-6-1",
+            "imageFileName": "bge/company/1.jpeg"
+          }
+        },
+        {
+          "textSection": {
+            "sectionId": "0-0-0-1-1",
+            "subText": "OUR MISSION IS TO ILLUMINATE YOUR LIFE WITH EXCELLENCE AND ENSURE COMPLETE AND UNDENIABLE SAFETY. WE ARE DEDICATED TO PROVIDING UNPARALLELED ELECTRICAL SOLUTIONS THAT PRIORITIZE SAFETY, EFFICIENCY, AND INNOVATION. COMMITTED TO INTEGRITY AND TRANSPARENCY, WE STRIVE TO BUILD LASTING RELATIONSHIPS WITH OUR CLIENTS. BY COMBINING TECHNICAL EXPERTISE WITH A CLIENT-CENTRIC APPROACH, WE AIM TO EXCEED EXPECTATIONS AND ENSURE THE SEAMLESS INTEGRATION OF CUTTING-EDGE ELECTRICAL SYSTEMS INTO YOUR HOME. BRIGHT GUY ELECTRIC IS NOT JUST ABOUT FIXING WIRES; IT'S ABOUT EMPOWERING YOUR SPACE WITH RELIABILITY, COMFORT, AND A BRIGHT FUTURE.",
+            "text": "Our Mission"
+          }
+        },
+        {
+          "textSection": {
+            "sectionId": "0-0-0-1-2",
+            "subText": "OUR CORE VALUES REVOLVE AROUND YOUR HOME'S SAFETY, COMFORT, AND SATISFACTION. WE PRIORITIZE TRANSPARENT COMMUNICATION, ENSURING YOU'RE INFORMED AT EVERY STEP OF THE PROCESS. OUR SKILLED AND RELIABLE TEAM IS COMMITTED TO DELIVERING TOP-NOTCH ELECTRICAL SOLUTIONS THAT NOT ONLY MEET INDUSTRY STANDARDS BUT ALSO EXCEED YOUR EXPECTATIONS. WE UNDERSTAND THE IMPORTANCE OF YOUR HOME, AND OUR DEDICATION TO QUALITY WORKMANSHIP, INTEGRITY, AND A CUSTOMER-FIRST APPROACH SETS US APART. TRUST US TO BRING EXPERTISE AND A PERSONAL TOUCH TO EVERY PROJECT, MAKING YOUR HOME A SAFER AND MORE EFFICIENT PLACE FOR YOU AND YOUR FAMILY.",
+            "text": "Core Values"
+          }
+        },
+        {
+          "imageSection": {
+            "sectionId": "da41ff67-90d5-42fd-b38a-3e2b0f19a69b",
+            "images": [
+              { "link": "images/bge/company/2.jpeg" },
+              { "link": "images/bge/company/3.jpeg" }
+            ]
+          }
+        },
+        {
+          "imageSection": {
+            "sectionId": "da41ff67-90d5-42fd-b38a-3e2b0f19a69b",
+            "images": [
+              { "link": "images/bge/company/4.jpeg" },
+              { "link": "images/bge/company/5.jpeg" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "pageId": "347ea1cb-679d-4640-866c-68cfbe665c91",
+      "name": "Contact",
+      "link": "contact",
+      "sections": [
+        {
+          "contactSection": {
+            "sectionId": "0-0-0-0-11",
+            "email": "seantyson@brightguyelectric.com",
+            "phoneNumber": "(763) 228-0673",
+            "phoneTel": "+17632280673",
+            "socialLink": "https://www.facebook.com/profile.php?id=61555169669613",
+            "socialName": "Facebook",
+            "socialUsername": "Bright-Guy-Electric",
+            "subText": "Call, email, or send us a message on Facebook with your questions and feedback.",
+            "text": "Contact Us"
+          }
+        },
+        {
+          "textSection": {
+            "sectionId": "bdede417-7a96-40a0-99b7-bd3987d8e67d",
+            "subText": "“With over a decade of hands-on experience as a licensed electrician, I bring a wealth of expertise and dedication to every project. As the owner-operator of Bright Guy Electric, I take pride in personally overseeing every aspect of our work to ensure it meets the highest standards of safety and quality. My mission is to deliver dependable, innovative electrical solutions tailored to your needs, whether it’s residential wiring, commercial projects, and anything in between. Clients choose us for our commitment to superior craftsmanship, honest communication, and a passion for powering their homes and businesses with precision. At Bright Guy Electric, your satisfaction isn’t just a goal—it’s a guarantee.”",
+            "text": "Sean Tyson, Owner"
+          }
+        }
+      ]
+    }
+  ],
+  "phoneNumber": "(763) 228-0673",
+  "phoneTel": "17632280673",
+  "socialLink": "https://www.facebook.com/profile.php?id=61555169669613",
+  "socialName": "Facebook",
+  "socialUsername": "Bright-Guy-Electric",
+  "tagline": "Unquestionable safety and precision. License #807390",
+  "themeDefault": "bumblebee"
+}
